@@ -1,0 +1,89 @@
+body{
+    margin: 0px;
+   font-family: "poppins",sans-serif;
+}
+
+
+.container{
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+.left{
+    width: 50vw;
+    height: 100vh;
+   
+    background-color: #6fb3d8;
+    background: radial-gradient(circle ,white,#6fb3d8 55%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+img{
+    width: 30vw;
+    border-radius: 2cap;
+
+}
+
+.right{
+    background-color: rgb(235, 235, 235);
+    width: 50vw;
+    height: 100vh;
+    
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   row-gap: vh;
+}
+
+.forgotpass{
+    display: block;
+    text-align: right;
+    color: black;
+    text-decoration: none;
+    font-size: 13px;
+    
+   }
+
+label{
+    font-size: 15px;
+}
+input{
+    width: 40vw;
+    height: 6vh;
+    border-radius: .5cap;
+    background-color: white;
+    color: black;
+    border: none;
+    
+}
+.welcome{
+    text-align: center;
+}
+.greeting{
+    margin: 0;
+    font-size: 36px;
+}
+.welcome >p{
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+button{
+    margin-top: 2vh;
+    width: 40vw;
+    height: 5vh;
+    border-radius: 0.5cap;
+    background-color: #6fb3d8;
+    border: none;
+    color: white;
+}
+
+.footer{
+    font-size: 15px;
+}
+.footer a{
+    text-decoration: none;
+    color: #6fb3d8;
+}
